@@ -1,0 +1,12 @@
+{
+  "app_title": "किसानमित्र",
+  "login_welcome": "किसानमित्र में आपका स्वागत है",
+  "email_hint": "ईमेल",
+  "password_hint": "पासवर्ड",
+  "login_button": "लॉग इन करें",
+  "google_login_button": "Google के साथ साइन इन करें",
+  "phone_login_button": "फ़ोन के साथ साइन इन करें",
+  "settings_title": "समायोजन",
+  "language_label": "भाषा",
+  "logout_button": "लॉग आउट"
+}

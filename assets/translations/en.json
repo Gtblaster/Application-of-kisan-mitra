@@ -1,0 +1,12 @@
+{
+  "app_title": "Kisanmitra",
+  "login_welcome": "Welcome to Kisanmitra",
+  "email_hint": "Email",
+  "password_hint": "Password",
+  "login_button": "Login",
+  "google_login_button": "Sign in with Google",
+  "phone_login_button": "Sign in with Phone",
+  "settings_title": "Settings",
+  "language_label": "Language",
+  "logout_button": "Logout"
+}
